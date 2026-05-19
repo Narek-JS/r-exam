@@ -1,0 +1,83 @@
+{
+  "common": {
+    "name": "Ashot",
+    "lastName": "Ghukasyan",
+    "home": "Home",
+    "resume": "Resume",
+    "projects": "Projects",
+    "languages": "Languages",
+    "contacts": "Contacts",
+    "position": "Banking Operations Specialist",
+    "pages": "Pages",
+    "language": "Language",
+    "bannerImageAlt": "Banner Image",
+    "profileImageAlt": "Profile Image",
+    "linkedinImageAlt": "LinkedIn Image",
+    "websiteImageAlt": "Portfolio Website",
+    "githubImageAlt": "Github Image",
+    "en": "English",
+    "hy": "Հայերեն",
+    "ru": "Русский"
+  },
+  "aboutMe": {
+    "title-slice-one": "About",
+    "title-slice-two": "Me",
+    "description-slice-one": "Hi! I'm Ashot Ghukasyan, a finance and accounting professional with experience in banking operations, financial services, accounting documentation, and client relationship management. I'm skilled in working with financial records, reporting processes, and daily financial operations, with a strong foundation in finance, accounting, and auditing.",
+    "description-slice-two": "I bring analytical thinking, clear communication, and a professional approach to every task. I'm motivated to grow in banking and finance, deliver reliable client service, and contribute to accurate, well-organized financial operations."
+  },
+  "personalInfo": {
+    "title-slice-one": "Personal",
+    "title-slice-two": "Information",
+    "age": "Age",
+    "address": "Address",
+    "phone": "Phone",
+    "mail": "Email",
+    "city": "Yerevan, Armenia"
+  },
+  "hobby": {
+    "title-slice-one": "Professional",
+    "title-slice-two": "Focus",
+    "description-slice-one": "I focus on accuracy, accountability, and clear communication in financial and banking environments. I enjoy working with structured processes, financial documentation, and tools that help teams deliver consistent, high-quality service.",
+    "description-slice-two": "Continuous learning in finance, accounting standards, and banking operations is important to me. I stay organized, approach problems analytically, and aim to build long-term trust with clients and colleagues through dependable work."
+  },
+  "downloadCv": {
+    "resumeName": "Ashot Ghukasyan Resume",
+    "buttonText-slice-one": "Download",
+    "buttonText-slice-two": "CV"
+  },
+  "languages": {
+    "title_slice_one": "Language",
+    "title_slice_two": "Proficiency",
+    "description": "Languages I use professionally and in daily communication.",
+    "armenian": "Armenian (Native)",
+    "english": "English (Advanced)",
+    "russian": "Russian (Advanced)"
+  },
+  "resume": {
+    "title_slice_one": "Professional",
+    "title_slice_two": "Skills"
+  },
+  "achievements": {
+    "title": "Experience",
+    "araratbankDescription": "Banking Operations Specialist at AraratBank OJSC, supporting clients with daily banking operations, financial services, and transaction processes. I work with banking systems, client accounts, and financial documentation while maintaining professional client relationship management and service standards.",
+    "araratbankImageAlt": "AraratBank logo",
+    "araratbankDate": "Mar 2024 - Present",
+    "artlarDescription": "Finance and Accounting at Art-Lar Finance and Accounting, handling accounting documentation, financial records, reporting processes, and daily financial operations. I worked with accounting systems, client financial data, and financial documentation in a professional accounting environment.",
+    "artlarImageAlt": "Art-Lar Finance and Accounting logo",
+    "artlarDate": "May 2022 - Mar 2024"
+  },
+  "educations": {
+    "title": "Education",
+    "mastersTitle": "Master's Degree — Yerevan State University",
+    "mastersDescription": "Focused on accounting, auditing, financial reporting, and risk management. Developed professional and analytical skills in finance, business operations, and accounting systems.",
+    "mastersDate": "Nov 2022 - Oct 2024",
+    "bachelorsTitle": "Bachelor's Degree — Yerevan State University",
+    "bachelorsDescription": "Studied finance, accounting, financial analysis, and business management. Built knowledge in financial systems, reporting, economics, and analytical thinking.",
+    "bachelorsDate": "Sep 2016 - Nov 2021",
+    "universityImageAlt": "Yerevan State University Logo"
+  },
+  "footer": {
+    "text-one": "Have any questions? Contact",
+    "text-two": "Copyright © {year}, Portfolio, all rights reserved"
+  }
+}
